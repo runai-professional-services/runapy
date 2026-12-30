@@ -114,7 +114,7 @@ class WorkloadV2Configuration(BaseModel):
             return cls.model_validate(obj)
 
         _obj = cls.model_validate({
-            "mnnvl": obj.get("mnnvl") if obj.get("mnnvl") is not None else &#39;None&#39;,
+            "mnnvl": obj.get("mnnvl") if obj.get("mnnvl") is not None else 'None',
             "userCredentials": WorkloadV2UpdateConfigurationUserCredentials.from_dict(obj["userCredentials"]) if obj.get("userCredentials") is not None else None
         })
         return _obj
